@@ -3,4 +3,6 @@
 
 - https://www.service-public.fr/professionnels-entreprises/vosdroits/F23266
 - http://www.journaldunet.com/management/pratique/creation-d-entreprise/5081/tva-pour-auto-entrepreneur.html
+
 - https://www.cfe.urssaf.fr/autoentrepreneur/CFE_Bienvenue
+- https://www.cfe.urssaf.fr/autoentrepreneur/CFE_Declaration
