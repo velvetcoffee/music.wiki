@@ -1,0 +1,1 @@
+http://www.journaldunet.com/management/pratique/creation-d-entreprise/5081/tva-pour-auto-entrepreneur.html
