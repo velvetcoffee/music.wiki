@@ -1,4 +1,5 @@
 - https://www.apce.com/pid14816/pj-commercants.html
+- http://www.guichet-entreprises.fr/
 
 - https://www.service-public.fr/professionnels-entreprises/vosdroits/F23266
 - http://www.journaldunet.com/management/pratique/creation-d-entreprise/5081/tva-pour-auto-entrepreneur.html
