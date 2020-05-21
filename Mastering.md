@@ -1,2 +1,0 @@
-- https://www.musicianonamission.com/how-to-master-a-song/
-- http://prosoundformula.com/how-to-master-a-song/
